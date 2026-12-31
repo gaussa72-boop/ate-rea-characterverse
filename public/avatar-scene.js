@@ -58,7 +58,7 @@ if (mount) {
   canvas.addEventListener("pointermove",e=>{if(drag){targetY+=(e.clientX-lastX)*.008;lastX=e.clientX}});
   canvas.addEventListener("pointerup",()=>drag=false);
   canvas.addEventListener("pointercancel",()=>drag=false);
-  const palette={ate_rea:[0x243d68,0xf2c76e],aite:[0x194d66,0x75efff],ionos:[0x34275e,0x9b8bff],shea:[0x6b3558,0xffc1dc],aleron:[0x46516c,0xe3d4a0],urlichta:[0x5b4a20,0xffe9a3]};
+  const palette={ate_rea:[0x243d68,0xf2c76e],aite:[0x194d66,0x75efff],ionos:[0x34275e,0x9b8bff],shea:[0x6b3558,0xffc1dc],aleron:[0x46516c,0xe3d4a0],urlichta:[0x5b4a20,0xffe9a3],kaelor:[0x263e52,0xa9d7e8],talaris:[0x263c48,0xb7d6e5],elya_var:[0x3c5143,0x9dd1a6],ilyra:[0x343b67,0x9cb8ff],teren:[0x514333,0xe0bd7a]};
   function setProfile(profile={}) {
     const id=profile.id||profile.characterId||"custom";
     const colors=palette[id]||[0x243d68,0xf2c76e];
