@@ -6,7 +6,8 @@
   "scripts": {
     "build": "esbuild public/local-ai.js --bundle --format=esm --platform=browser --outfile=public/local-ai.bundle.js && esbuild public/avatar-scene.js --bundle --format=esm --platform=browser --outfile=public/avatar-scene.bundle.js",
     "postinstall": "npm run build",
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "node scripts/test-character-catalog.mjs"
   },
   "dependencies": {
     "@mlc-ai/web-llm": "^0.2.79",
