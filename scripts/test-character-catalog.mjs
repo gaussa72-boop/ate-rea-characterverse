@@ -1,0 +1,12 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+const server = await readFile(new URL("../server.js", import.meta.url), "utf8");
+const avatar = await readFile(new URL("../public/avatar.html", import.meta.url), "utf8");
+const scene = await readFile(new URL("../public/avatar-scene.js", import.meta.url), "utf8");
+const expected = ["ate_rea", "aite", "ionos", "shea", "aleron", "urlichta", "kaelor", "talaris", "elya_var", "ilyra", "teren"];
+for (const id of expected) assert.match(server, new RegExp("\\b" + id + "\\s*:"));
+assert.match(server, /app\.get\("\/api\/characters",\s*\(_q, r\) => r\.json\(Object\.entries\(characters\)/);
+assert.match(avatar, /fetch\(API\+"\/api\/characters"\)/);
+assert.match(avatar, /data-character/);
+for (const id of expected) assert.match(scene, new RegExp("\\b" + id + "\\s*:\\[/"));
+console.log("CharacterVerse catalog test passed: " + expected.length + " selectable character IDs.");
