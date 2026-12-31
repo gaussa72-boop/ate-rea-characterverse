@@ -8,5 +8,5 @@ for (const id of expected) assert.match(server, new RegExp("\\b" + id + "\\s*:")
 assert.match(server, /app\.get\("\/api\/characters",\s*\(_q, r\) => r\.json\(Object\.entries\(characters\)/);
 assert.match(avatar, /fetch\(API\+"\/api\/characters"\)/);
 assert.match(avatar, /data-character/);
-for (const id of expected) assert.match(scene, new RegExp("\\b" + id + "\\s*:\\[/"));
+for (const id of expected) assert.match(scene, new RegExp("\\b" + id + "\\s*:\\["));
 console.log("CharacterVerse catalog test passed: " + expected.length + " selectable character IDs.");
