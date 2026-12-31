@@ -1,0 +1,22 @@
+name: CharacterVerse catalog tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install dependencies without running the production build
+        run: npm install --ignore-scripts --no-audit --no-fund
+      - name: Test CharacterVerse catalog and avatar integration
+        run: npm test
