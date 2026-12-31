@@ -36,3 +36,12 @@ The generated persona can be saved in browser-local storage and selected from th
 - The creator reports a clear configuration error if the API key is not set. Never commit API keys to GitHub.
 
 The app uses the existing dedicated Render web service `ate-rea-characterverse` in Frankfurt. ULTIMA Central and ULTIMA Unify link to the creator from their project directory/navigation.
+
+
+## CharacterVerse character catalog
+
+The character gallery is loaded from the server-side `/api/characters` catalog so selectable avatars and chat profiles share the same IDs and source data. The current documented catalog includes the six original core characters plus the five protagonists of the November–December 2026 character chronicles: Kaelor, Talaris, Elya Var, Ilyra and Teren.
+
+The 3D scene applies a distinct color palette to each catalog ID. These are stylized shared 3D avatar forms, not individually sculpted or photorealistic character models. The catalog is limited to characters documented in the current repository; it does not claim to include unpublished or external lore.
+
+Run `npm test` to validate the catalog and gallery integration.
